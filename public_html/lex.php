@@ -175,6 +175,7 @@ Search Word Alignment Database for <i><?php echo $lang; ?></i></h2>
 
 <?php
 $first_letters=array();
+/*
 if (get_initial($first_letters,$lang)>1){
     foreach ($first_letters as $l){
 	echo '<a rel="nofollow" href="?l='.$lang.'&amp;f='.urlencode($l).'">';
@@ -182,6 +183,7 @@ if (get_initial($first_letters,$lang)>1){
     }
     echo "<p>";
 }
+*/
 ?>
 
 <div class="query">
